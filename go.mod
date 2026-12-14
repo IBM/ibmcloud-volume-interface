@@ -5,8 +5,8 @@ go 1.26.11
 require (
 	github.com/BurntSushi/toml v1.0.0
 	github.com/IBM-Cloud/ibm-cloud-cli-sdk v0.6.7
-	github.com/IBM/secret-common-lib v1.1.19-0.20261210141546-fb7e3ab978e1
-	github.com/IBM/secret-utils-lib v1.1.19-0.20261210103021-5cfa1806b912
+	github.com/IBM/secret-common-lib v1.1.19
+	github.com/IBM/secret-utils-lib v1.1.19
 	github.com/golang-jwt/jwt/v4 v4.5.2
 	github.com/kelseyhightower/envconfig v1.4.0
 	github.com/prometheus/client_golang v1.23.2

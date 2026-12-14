@@ -4,10 +4,10 @@ github.com/IBM-Cloud/ibm-cloud-cli-sdk v0.6.7 h1:eHgfQl6IeSmzWUyiSi13CvoFYsovoyq
 github.com/IBM-Cloud/ibm-cloud-cli-sdk v0.6.7/go.mod h1:RiUvKuHKTBmBApDMUQzBL14pQUGKcx/IioKQPIcRQjs=
 github.com/IBM/go-sdk-core/v5 v5.25.4 h1:Xmlv8hvj6PdJQpPcACHoDOqPGWa3jf6UUWCFAMiE1F4=
 github.com/IBM/go-sdk-core/v5 v5.25.4/go.mod h1:83BKM+mYr4eUlkiCJWf36wjF7PSdOOAxeIjTfoSCnTg=
-github.com/IBM/secret-common-lib v1.1.19-0.20261210141546-fb7e3ab978e1 h1:VLQRdklz6oVr5glyjImNg4Jw5HsGVEm3IU4Z1HzlKiY=
-github.com/IBM/secret-common-lib v1.1.19-0.20261210141546-fb7e3ab978e1/go.mod h1:O7Pa4jTfqJJr8fBOQmFo+tLtv091uIWzFCBPfeIcvS4=
-github.com/IBM/secret-utils-lib v1.1.19-0.20261210103021-5cfa1806b912 h1:QJeWbZIKNmxXzPW96TzYkxMnXBfNFQtI4c63Yay8ko8=
-github.com/IBM/secret-utils-lib v1.1.19-0.20261210103021-5cfa1806b912/go.mod h1:1Ihy7J+kz7+chnxcL8B+y8C1XsCvaRFVcNCsjcfSCes=
+github.com/IBM/secret-common-lib v1.1.19 h1:CnBy3DmtD1uGV54dUf5gNlnoUN18O8fiiwcNWEAkTcc=
+github.com/IBM/secret-common-lib v1.1.19/go.mod h1:rf+g+LibujQFTs9QlYPEMujMeJuuJvrKwYaXEaaexP0=
+github.com/IBM/secret-utils-lib v1.1.19 h1:Py2hwBCB9oG/l/R4lD7DQZBh3gRv3798ilAKUY6LZjw=
+github.com/IBM/secret-utils-lib v1.1.19/go.mod h1:1Ihy7J+kz7+chnxcL8B+y8C1XsCvaRFVcNCsjcfSCes=
 github.com/Masterminds/semver/v3 v3.4.0 h1:Zog+i5UMtVoCU8oKka5P7i9q9HgrJeGzI9SA1Xbatp0=
 github.com/Masterminds/semver/v3 v3.4.0/go.mod h1:4V+yj/TJE1HU9XfppCwVMZq3I84lprf4nC11bSS5beM=
 github.com/benbjohnson/clock v1.1.0 h1:Q92kusRqC1XV2MjkWETPvjJVqKetz1OzxZB7mHJLju8=
